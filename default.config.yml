@@ -313,6 +313,7 @@ homebrew_cask_apps:
   - font-fira-code
   - font-inter
   - font-jetbrains-mono
+  - font-symbols-only-nerd-font
 
 ### Dotfiles ###
 # See `geerlingguy.dotfiles` role documentation for usage instructions.
